@@ -18,12 +18,6 @@ environment variable and watch the exact same rental request flow through the sy
 differently. That comparison is the whole point of the project -- most tutorials only
 ever show you one style, which makes it hard to feel the trade-off for yourself.
 
-> **A note on this build.** This project was generated in a sandboxed environment without
-> access to Maven Central or a Docker daemon, so it has **not** been compiled or run here
-> -- only carefully hand-written and reviewed. `mvn` and `docker compose` both need normal
-> internet access, which your own machine will have. If anything doesn't compile, it's
-> most likely a small typo; the "Troubleshooting" section at the bottom has pointers.
-
 ## Why gear rental, and why these two sagas
 
 A rental has a natural two-act structure, and each act teaches something different:
